@@ -531,5 +531,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 ---
 
 <p align="center">
-  Built with ❤️ by <b>Soham</b> — Sentinel IDS/IPS
+  Built with ❤️ by <b>Darshan , Soham and Akshay</b> — IDS/IPS
 </p>
